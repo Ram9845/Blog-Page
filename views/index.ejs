@@ -1,0 +1,95 @@
+<%- include('constant/header.ejs') %>
+
+<link rel="stylesheet" href="main.css">
+
+<main class="main">
+    <div class="container">
+        <section class="hero">
+            <h2 class="hero-title">Welcome to My Blog</h2>
+            <p class="hero-subtitle">Sharing thoughts, stories, and experiences</p>
+        </section>
+
+        <section class="blog-section">
+            <h3 class="section-title">Latest Blog Posts</h3>
+            
+            <div class="blog-grid">
+                <!-- Sample Blog Post 1 -->
+                <article class="blog-card">
+                    <!-- <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250" alt="Blog post image">
+                    </div> -->
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">Feb 10, 2026</span>
+                            <span class="blog-category">Technology</span>
+                        </div>
+                        <h4 class="blog-title">Getting Started with Node.js</h4>
+                        <p class="blog-excerpt">
+                            Learn the fundamentals of Node.js and how to build your first web application. 
+                            This comprehensive guide covers everything you need to know.
+                        </p>
+                        <div class="blog-actions">
+                            <a href="/blog/1" class="btn btn-read">Read More</a>
+                            <div class="blog-buttons">
+                                <a href="/edit/1" class="btn-icon btn-edit" title="Edit">✏️</a>
+                                <a href="/delete/1" class="btn-icon btn-delete" title="Delete">🗑️</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sample Blog Post 2 -->
+                <article class="blog-card">
+                    <!-- <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250" alt="Blog post image">
+                    </div> -->
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">Feb 8, 2026</span>
+                            <span class="blog-category">Design</span>
+                        </div>
+                        <h4 class="blog-title">Modern Web Design Trends</h4>
+                        <p class="blog-excerpt">
+                            Explore the latest trends in web design and how to implement them in your projects. 
+                            From minimalism to bold typography.
+                        </p>
+                        <div class="blog-actions">
+                            <a href="/blog/2" class="btn btn-read">Read More</a>
+                            <div class="blog-buttons">
+                                <a href="/edit/2" class="btn-icon btn-edit" title="Edit">✏️</a>
+                                <a href="/delete/2" class="btn-icon btn-delete" title="Delete">🗑️</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sample Blog Post 3 -->
+                <article class="blog-card">
+                    <!-- <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250" alt="Blog post image">
+                    </div> -->
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">Feb 5, 2026</span>
+                            <span class="blog-category">Tutorial</span>
+                        </div>
+                        <h4 class="blog-title">CSS Grid Layout Guide</h4>
+                        <p class="blog-excerpt">
+                            Master CSS Grid with this practical guide. Learn how to create responsive layouts 
+                            with ease using modern CSS techniques.
+                        </p>
+                        <div class="blog-actions">
+                            <a href="/blog/3" class="btn btn-read">Read More</a>
+                            <div class="blog-buttons">
+                                <a href="/edit/3" class="btn-icon btn-edit" title="Edit">✏️</a>
+                                <a href="/delete/3" class="btn-icon btn-delete" title="Delete">🗑️</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+</main>
+
+<%- include('constant/footer.ejs') %>
